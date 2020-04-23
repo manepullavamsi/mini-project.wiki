@@ -5,16 +5,16 @@
                        **3. Text Entered by user**
 1. If a user chooses option one(1) then we use Python module _Speech_recognition_ this module where in this module we have recognized method by using this we are going to recognize the user's voice and then we convert it into text by using recognize method in Speech_recognize module.
 Code:`import speech_recognition as sr`
-      ` r = sr.Recognizer()
-    with sr.Microphone() as source:
-        print("Speak Anything :")
-        audio = r.listen(source)
-        try:
-            text = r.recognize_google(audio)
-            print("You said : {}".format(text))
-        except:
-            print("Sorry could not recognize what you said")
-    recognized_text=text`
+       `r = sr.Recognizer()`
+    `with sr.Microphone() as source:`
+        `print("Speak Anything :")`
+        `audio = r.listen(source)`
+        `try:`
+            `text = r.recognize_google(audio)`
+            `print("You said : {}".format(text))`
+        `except:`
+            `print("Sorry could not recognize what you said")`
+    `recognized_text=text`
 2. If user chooses an option Two we use > **IBM Specch to text Translator **  After converting user Audio file into text This Can be Done by Following:
                           `url_speechtotext = "https://api.eu-gb.speech-to-text.watson.cloud.ibm.com/instances/1722eacb-4b3b-4918-bb09-f7622afdcb57"#replace speech _to_text urlwhich had copied after creating speech to text service in IBM Cloud
       
